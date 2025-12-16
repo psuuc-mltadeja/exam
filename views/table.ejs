@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Users List</title>
+</head>
+<body>
+
+<h2>All Users</h2>
+
+<table border="1" cellpadding="8">
+    <tr>
+        <th>#</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Created At</th>
+    </tr>
+
+    <% users.forEach((user, index) => { %>
+        <tr>
+            <td><%= index + 1 %></td>
+            <td><%= user.name %></td>
+            <td><%= user.email %></td>
+            <td><%= user.createdAt %></td>
+        </tr>
+    <% }) %>
+
+</table>
+
+</body>
+</html>

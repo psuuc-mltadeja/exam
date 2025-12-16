@@ -1,0 +1,25 @@
+<form action="/users/register" method="post">
+
+    username<br>
+    <input type="text" name="username" value="<%= formData.username || '' %>">
+
+    <% if (errors.username) { %>
+        <p style="color:red">
+            <%= errors.username.message %>
+        </p>
+        <% } %>
+
+            <br>
+
+            password<br>
+            <input type="password" name="password" required>
+
+            <% if (errors.password) { %>
+                <p style="color:red">
+                    <%= errors.password.message %>
+                </p>
+                <% } %>
+
+                    <br>
+                    <button type="submit">add</button>
+</form>
